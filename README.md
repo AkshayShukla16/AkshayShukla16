@@ -30,8 +30,9 @@
   <img src="https://readmestats.999857.xyz/api/top-langs?username=akshayshukla16&theme=radical&show_icons=true&locale=en&layout=compact" alt="akshayshukla16" />
 </p>
 
+<!--
 ## 🐍 Contribution Snake
 ![snake gif](https://raw.githubusercontent.com/akshayshukla16/akshayshukla16/output/github-contribution-grid-snake-dark.svg)
-
+-->
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
