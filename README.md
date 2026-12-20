@@ -5,7 +5,7 @@
 <img src="https://image.lexica.art/full_jpg/95e7c388-20e9-42f7-8c11-68f8de36b47e" alt="coder" align="right" width="300" height="450">
 
 - 💬 Ask me about --> Python, GenAI, Agentic AI, RAG, LangChain, LangGraph, MCP, HTML, CSS, JavaScript, React.js, MongoDB, Node.js, C, C++, Engineering, Design, Algorithm
-- 📫 Reach me: <a href="https://www.linkedin.com/in/akshay-kumar-shukla-2b9185231/" target="_blank">LinkedIn</a>
+- 📫 Reach me: <a href="https://www.linkedin.com/in/akshaykshukla/" target="_blank">LinkedIn</a>
 - ⚡ Fun fact: I am a good learner.
 
 <br clear="both"/>
